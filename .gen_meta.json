@@ -1,0 +1,12 @@
+{
+  "strength": 4,
+  "technique": "SA",
+  "metric": "TLCC",
+  "branch_type": "Bug",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 110,
+  "loc": 2500,
+  "branch_name": "SA_Total-Logical-Combinatorial-Coverage_Bug_2.6"
+}
