@@ -1,0 +1,12 @@
+{
+  "strength": 4,
+  "technique": "SA",
+  "metric": "TDI",
+  "branch_type": "BugFX",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 112,
+  "loc": 2551,
+  "branch_name": "SA_Technical-Debt-Impact_BugFX_2.6"
+}
