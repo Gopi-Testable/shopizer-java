@@ -1,0 +1,12 @@
+{
+  "strength": 4,
+  "technique": "SA",
+  "metric": "EPI",
+  "branch_type": "CC",
+  "version": "2.6",
+  "language": "python",
+  "runtime": "3.12",
+  "n_functions": 102,
+  "loc": 2573,
+  "branch_name": "SA_Execution-Path-Integrity_CC_2.6"
+}
